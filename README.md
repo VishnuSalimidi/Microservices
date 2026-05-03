@@ -1,4 +1,4 @@
-# spring-boot-microservices
+# microservices
 A real time microservices supply monitoring project utilizing spring cloud technologies framework. Services can connect/interact with each other or can also connect with external tools as shown in the Architectural layer below. 
 
 ## Services and their functionality
